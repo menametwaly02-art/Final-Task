@@ -1,0 +1,252 @@
+/* ===== إعدادات عامة ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #25313f;
+    margin: 0;
+    padding: 25px 15px;
+    line-height: 1.9;
+    transition: background-color 0.3s;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ===== البطاقات (الأقسام) ===== */
+.card {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    border: 1px solid #e1e8f0;
+    border-radius: 10px;
+}
+
+/* ===== العناوين ===== */
+h1 {
+    font-size: 26px;
+    color: #14507a;
+    text-align: center;
+    margin: 0 0 20px 0;
+}
+
+h2 {
+    font-size: 21px;
+    color: #14507a;
+    border-right: 5px solid #2f80c2;
+    padding-right: 12px;
+    margin: 0 0 15px 0;
+}
+
+/* ===== النصوص ===== */
+p {
+    font-size: 17px;
+    text-align: justify;
+    margin: 12px 0;
+}
+
+ul {
+    padding-right: 22px;
+    margin: 10px 0;
+}
+
+li {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+li b {
+    color: #14507a;
+}
+
+.refs li {
+    margin-bottom: 6px;
+}
+
+/* ===== الصورة ===== */
+.main-image {
+    display: block;
+    width: 380px;
+    max-width: 100%;
+    margin: 0 auto 20px auto;
+    border: 1px solid #d7e1ec;
+    border-radius: 8px;
+}
+
+/* ===== بيانات الطالب ===== */
+.info {
+    background-color: #f7fafd;
+    border: 1px dashed #c9d9e8;
+    border-radius: 8px;
+    padding: 12px 18px;
+    margin-bottom: 20px;
+}
+
+.info p {
+    font-size: 16px;
+    margin: 5px 0;
+    text-align: right;
+}
+
+.info span {
+    font-weight: bold;
+    color: #14507a;
+}
+
+/* ===== الأزرار ===== */
+button {
+    background-color: #2f80c2;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 17px;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 26px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1f6296;
+}
+
+.welcome-box {
+    text-align: center;
+}
+
+#welcomeMsg {
+    display: none;
+    margin: 15px 0 0 0;
+    padding: 12px;
+    background-color: #eaf5ff;
+    border: 1px solid #b9dcf7;
+    border-radius: 8px;
+    color: #14507a;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* ===== الجدول ===== */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 5px;
+}
+
+th, td {
+    border: 1px solid #d7e1ec;
+    padding: 10px 12px;
+    text-align: center;
+    font-size: 16px;
+}
+
+th {
+    background-color: #e8f1fa;
+    color: #14507a;
+}
+
+tr:nth-child(even) td {
+    background-color: #f9fbfd;
+}
+
+/* ===== الروابط ===== */
+a {
+    color: #1d6fa5;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0 30px 0;
+}
+
+/* ===== الوضع الغامق (بيتغير من الزرار) ===== */
+body.dark {
+    background-color: #1f2733;
+    color: #e6edf5;
+}
+
+body.dark .card {
+    background-color: #2a3441;
+    border-color: #3a4757;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark .info span,
+body.dark li b {
+    color: #7cc0f5;
+}
+
+body.dark h2 {
+    border-right-color: #7cc0f5;
+}
+
+body.dark .info {
+    background-color: #313d4a;
+    border-color: #45535f;
+}
+
+body.dark th {
+    background-color: #354252;
+    color: #cfe4f7;
+}
+
+body.dark th,
+body.dark td {
+    border-color: #45535f;
+}
+
+body.dark tr:nth-child(even) td {
+    background-color: #313d4a;
+}
+
+body.dark #welcomeMsg {
+    background-color: #354252;
+    border-color: #45535f;
+    color: #cfe4f7;
+}
+
+body.dark a {
+    color: #8ecbfa;
+}
+
+/* ===== للموبايل ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p, li, th, td {
+        font-size: 16px;
+    }
+
+    .main-image {
+        width: 100%;
+    }
+}
